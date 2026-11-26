@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Safari Wanderers</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="images/favicon/Favicon.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="css/uikit.css" />
+  </head>
+
+  <body>
+    <!----------------------header start-------------------------------->
+    <header>
+      <div class="top-bar">
+        <div class="container top-bar-area">
+          <div class="floated-left">
+            <ul>
+              <li>
+                <a href="tel:9875374419"
+                  ><img
+                    src="images/header/top-nav-icon-phone.svg"
+                  />&nbsp;9875374419</a
+                >
+              </li>
+              <li>
+                <img src="images/header/top-nav-icon-location.svg" />&nbsp;
+                94/1C Garpar Road, Kolkata - 700009
+              </li>
+              <li>
+                <a href="mailto:samrat@worldtrippersclub.com"
+                  ><img
+                    src="images/header/top-nav-icon-mail.svg"
+                  />&nbsp;samrat@worldtrippersclub.com</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="floated-right">
+            <ul>
+              <li>
+                <a href="#"><img src="images/header/top-nav-icon-fb.svg" /></a>
+              </li>
+              <li>
+                <a href="#"
+                  ><img src="images/header/top-nav-icon-instagram.svg"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <nav>
+        <div class="container">
+          <div class="wrapper">
+            <div class="logo">
+              <a href="index.html"><img src="images/logo/Logo.png" /></a>
+            </div>
+            <input type="radio" name="slider" id="menu-btn" />
+            <input type="radio" name="slider" id="close-btn" />
+            <ul class="nav-links">
+              <label for="close-btn" class="btn close-btn">
+                <i class="bx bx-x"></i>
+              </label>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li>
+                <a href="#" class="desktop-item"
+                  >Tour Packages<i class="bx bx-chevron-down"></i
+                ></a>
+                <input type="checkbox" id="showDrop" />
+                <label for="showDrop" class="mobile-item"
+                  >Tour Packages<i class="bx bx-chevron-down"></i
+                ></label>
+                <ul class="drop-menu">
+                  <li><a href="tour-package.html">5 Days/ 6 Nights</a></li>
+                  <li><a href="tour-package.html">7 Days/ 8 Nights</a></li>
+                  <li><a href="tour-package.html">9 Days/ 10 Nights</a></li>
+                  <li><a href="tour-package.html">8 Days/ 9 Nights</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="hotel-booking.html">Hotel Booking</a>
+              </li>
+              <li><a href="safari.html">Safari</a></li>
+              <li><a href="transportation.html">Transportation</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li>
+                <a
+                  href="login.html"
+                  data-toggle="modal"
+                  data-target="#loginModal"
+                  >Travel Agent Login</a
+                >
+              </li>
+              <li class="mobile-active">
+                <a href="tel:9875374419"
+                  ><img
+                    src="images/header/top-nav-icon-phone.svg"
+                  />&nbsp;9875374419</a
+                >
+              </li>
+              <li class="mobile-active">
+                <a href="#"
+                  ><img
+                    src="images/header//top-nav-icon-location.svg"
+                  />&nbsp;94/1C Garpar Road, Kolkata - 700009</a
+                >
+              </li>
+              <li class="mobile-active">
+                <a href="mailto:samrat@worldtrippersclub.com"
+                  ><img
+                    src="images/header//top-nav-icon-mail.svg"
+                  />&nbsp;samrat@worldtrippersclub.com</a
+                >
+              </li>
+              <li class="mobile-active">
+                <ul>
+                  <li class="mobile-active">
+                    <a href="#"
+                      ><img src="images/header//top-nav-icon-fb.svg"
+                    /></a>
+                  </li>
+                  <li class="mobile-active mob-insta">
+                    <a href="#"
+                      ><img src="images/header//top-nav-icon-instagram.svg"
+                    /></a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+            <label for="menu-btn" class="btn menu-btn">
+              <i class="bx bx-menu"></i>
+            </label>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!----------------------header end-------------------------------->
+
+    <!----------------------BANNER-------------------------------->
+
+    <div class="banner">
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div
+            class="swiper-slide home-banner"
+            style="background: url(./images/home/banner.jpg)"
+          >
+            <h1>Explore Kenya</h1>
+          </div>
+          <div
+            class="swiper-slide home-banner"
+            style="background: url(./images/home/banner-2.jpg)"
+          >
+            <h1>Explore Kenya</h1>
+          </div>
+          <div
+            class="swiper-slide home-banner"
+            style="background: url(./images/home/banner-3.jpg)"
+          >
+            <h1>Explore Kenya</h1>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-scrollbar"></div>
+      </div>
+    </div>
+
+    <!----------------------EXPLORE KENYA-------------------------------->
+    <div class="explore-kenya">
+      <div class="container explore-kenya-area">
+        <div class="kenya-pic">
+          <img src="images/home/explore-kenya-pic.png" />
+        </div>
+        <div class="kenya-text">
+          <h3>EXPLORE KENYA</h3>
+          <h2>A Great Opportunity for All Adventure Lovers</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
+            ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas
+            accumsan lacus vel facilisis. Lorem ipsum dolor sit.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
+            ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas
+            accumsan lacus vel facilisis. Lorem ipsum dolor sit.
+          </p>
+          <a href="about.html" class="expore-kenya-btn">Know More</a>
+        </div>
+      </div>
+    </div>
+
+    <!------------------FEATURED TOUR--------------->
+    <div class="featured-tour">
+      <h3>AMAZING TOURS</h3>
+      <h2>Featured Tours</h2>
+
+      <div class="container featured-tour-area">
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup1()">
+            <img
+              src="images/tourdetails/tour-details-banner-pic-1.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup2()">
+            <img
+              src="images/tourdetails/tour-details-banner-pic-2.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup1()">
+            <img
+              src="images/home/featured-tour-8.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup2()">
+            <img
+              src="images/home/featured-tour-9.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup1()">
+            <img
+              src="images/home/featured-tour-5.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tour-box">
+          <div class="open-popup-btn" onclick="openFullPopup2()">
+            <img
+              src="images/home/featured-tour-6.jpg"
+              alt="Image 1"
+              class="img-fluid gallery-page-image"
+            />
+          </div>
+          <div class="tour-content-area">
+            <div class="price-duration">
+              <p class="only-duration">10 Days / 9 Nights</p>
+              <p class="only-price">$ 98,524</p>
+            </div>
+            <h4>Masai Mara Safari | Best of Africa</h4>
+            <div class="both-btn">
+              <a href="tour-details.html" class="view-details-btn"
+                >View Details</a
+              >
+              <a href="productbook.html" class="book-now-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!------------------CONTACT--------------->
+  
+    <!--  -->
+    <div class="container contact">
+      <div class="contact-page-send-message d-flex justify-content-between">
+        <div><img src="images/home/contact-us-pic.jpg" /></div>
+        <div
+          class="contact-page-form-bg"
+          style="background: url(./images/contactpage/contact-page-bg-2.jpg)"
+        >
+          <h2>Send Us a Message</h2>
+          <div class="contact-page-form-area">
+            <form>
+              <div
+                class="d-flex justify-content-between flex-wrap form-input-area"
+              >
+                <div>
+                  <input type="text" placeholder="First Name" /><br />
+                  <p class="error-message">45</p>
+                </div>
+                <div>
+                  <input type="text" placeholder="Last Name" /><br />
+                  <p class="error-message">45</p>
+                </div>
+
+                <div>
+                  <div class="d-flex justify-content-between input-area-mobile">
+                    <select class="contact-page-select_category">
+                      <option value="">+91</option>
+                      <option value="location-1">+245</option>
+                      <option value="location-2">+65</option>
+                      <option value="location-3">+89</option>
+                    </select>
+                    <input type="tel" placeholder="Phone" />
+                  </div>
+                  <p class="error-message">78</p>
+                </div>
+
+                <div>
+                  <input type="email" placeholder="Email" /><br />
+                  <p class="error-message">78</p>
+                </div>
+              </div>
+              <textarea placeholder="Message"></textarea>
+              <button type="submit" class="form-submit-btn">SUBMIT</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!------------------footer start--------------->
+    <footer>
+      <div
+        class="container footer-area d-flex justify-content-between flex-wrap"
+      >
+        <div>
+          <img src="images/logo/Logo-2.png" />
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod. It is a long established fact that a reader will be
+            distracted by the readable.
+          </p>
+        </div>
+        <div>
+          <h5>Useful Information</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="privacypolicy.html">Privacy Policy</a></li>
+            <li><a href="#">Need Help</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Contact Us</h5>
+          <ul>
+            <li>
+              <a href="tel:9875374419"
+                ><img
+                  src="images/header/top-nav-icon-phone.svg"
+                />&nbsp;9875374419</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img
+                  src="images/header/top-nav-icon-location.svg"
+                />&nbsp;94/1C Garpar Road, Kolkata - 700009</a
+              >
+            </li>
+            <li>
+              <a href="mailto:samrat@worldtrippersclub.com"
+                ><img
+                  src="images/header/top-nav-icon-mail.svg"
+                />&nbsp;samrat@worldtrippersclub.com</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="follow-us">Follow Us</h5>
+          <a href="#"><img src="images/header/top-nav-icon-fb.svg" /></a>
+          <a href="#"><img src="images/header/top-nav-icon-instagram.svg" /></a>
+        </div>
+      </div>
+
+      <div class="container copyright">
+        <p>
+          © Copyright 2024. All rights reserved. Design and Developed by Truepid
+          Technologies.
+        </p>
+      </div>
+    </footer>
+    <!------------------footer end--------------->
+
+    <!------------------full screen pop up 1--------------->
+    <!-- <button class="open-popup-btn" onclick="openFullPopup()">Open Full Screen Popup</button> -->
+    <div id="fullScreenPopuptour1" class="fullscreen-popup">
+      <div class="popup-inner">
+        <span class="close-popup" onclick="closeFullPopup1()">&times;</span>
+        <div class="swiper mySwiper3">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" class="fullscreen-banner">
+           <iframe width="1029" height="579" src="https://www.youtube.com/embed/NXPB6-ARFJA" title="Suhasini Guest House - Super Deluxe Room no - 301" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <!-- <img src="images/tourdetails/tour-details-banner-pic-1.jpg" /> -->
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-2.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-3.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-4.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-5.jpg" />
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+    <!------------------full screen pop up 1--------------->
+
+    <!------------------full screen pop up 2--------------->
+    <div id="fullScreenPopuptour2" class="fullscreen-popup">
+      <div class="popup-inner">
+        <span class="close-popup" onclick="closeFullPopup2()">&times;</span>
+        <div class="swiper mySwiper3">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-6.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-7.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-8.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-9.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-10.jpg" />
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+    <!------------------full screen pop up 2--------------->
+
+    <!------------------full screen pop up 3--------------->
+    <!-- <div id="fullScreenPopuptour3" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup3()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+         <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-1.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-2.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/home/featured-tour-gallery-3.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div> -->
+
+    <!------------------full screen pop up 3--------------->
+    <script>
+      function openFullPopup1() {
+        const popup = document.getElementById("fullScreenPopuptour1");
+        popup.classList.add("active");
+      }
+      function closeFullPopup1() {
+        const popup = document.getElementById("fullScreenPopuptour1");
+        popup.classList.remove("active");
+      }
+    </script>
+
+    <script>
+      function openFullPopup2() {
+        const popup = document.getElementById("fullScreenPopuptour2");
+        popup.classList.add("active");
+      }
+      function closeFullPopup2() {
+        const popup = document.getElementById("fullScreenPopuptour2");
+        popup.classList.remove("active");
+      }
+    </script>
+
+    <!-- <script>
+    function openFullPopup3() {
+      const popup = document.getElementById("fullScreenPopuptour3");
+      popup.classList.add("active");
+    }
+    function closeFullPopup3() {
+      const popup = document.getElementById("fullScreenPopuptour3");
+      popup.classList.remove("active");
+    }
+  </script> -->
+    <!---------->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/mine.js"></script>
+    <script src="js/uikit.js"></script>
+    <script src="js/uikit-icons.js"></script>
+  </body>
+</html>

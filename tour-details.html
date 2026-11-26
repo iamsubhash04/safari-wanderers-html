@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Tour-Details | Safari Wanderers</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/Favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/about-page-pic.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <link rel="stylesheet" type="text/css" href="css/uikit.css" />
+</head>
+
+<body>
+
+  <!----------------------header start-------------------------------->
+  <header>
+    <div class="top-bar">
+      <div class="container top-bar-area">
+        <div class="floated-left">
+          <ul>
+            <li><a href="tel:9875374419"><img src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a></li>
+            <li><img src="images/header/top-nav-icon-location.svg">&nbsp; 94/1C Garpar Road, Kolkata - 700009</li>
+            <li><a href="mailto:samrat@worldtrippersclub.com"><img
+                  src="images/header/top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a></li>
+          </ul>
+        </div>
+        <div class="floated-right">
+          <ul>
+            <li><a href="#"><img src="images/header/top-nav-icon-fb.svg"></a></li>
+            <li><a href="#"><img src="images/header/top-nav-icon-instagram.svg"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="container">
+        <div class="wrapper">
+          <div class="logo"><a href="index.html"><img src="images/logo/Logo.png"></a></div>
+          <input type="radio" name="slider" id="menu-btn">
+          <input type="radio" name="slider" id="close-btn">
+          <ul class="nav-links">
+            <label for="close-btn" class="btn close-btn">
+              <i class='bx bx-x'></i>
+            </label>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+              <a href="#" class="desktop-item">Tour Packages<i class='bx bx-chevron-down'></i></a>
+              <input type="checkbox" id="showDrop">
+              <label for="showDrop" class="mobile-item">Tour Packages<i class='bx bx-chevron-down'></i></label>
+              <ul class="drop-menu">
+                <li><a href="tour-package.html">5 Days/ 6 Nights</a></li>
+                <li><a href="tour-package.html">7 Days/ 8 Nights</a></li>
+                <li><a href="tour-package.html">9 Days/ 10 Nights</a></li>
+                <li><a href="tour-package.html">8 Days/ 9 Nights</a></li>
+              </ul>
+            </li>
+            <li>
+
+              <a href="hotel-booking.html">Hotel Booking</a>
+            </li>
+            <li><a href="safari.html">Safari</a></li>
+            <li><a href="transportation.html">Transportation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html" data-toggle="modal" data-target="#loginModal">Travel Agent Login</a></li>
+            <li class="mobile-active"><a href="tel:9875374419"><img
+                  src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a>
+            </li>
+            <li class="mobile-active"><a href="#"><img src="images/header//top-nav-icon-location.svg">&nbsp;94/1C Garpar
+                Road,
+                Kolkata - 700009</a></li>
+            <li class="mobile-active"><a href="mailto:samrat@worldtrippersclub.com"><img
+                  src="images/header//top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a>
+            </li>
+            <li class="mobile-active">
+              <ul>
+                <li class="mobile-active"><a href="#"><img src="images/header//top-nav-icon-fb.svg"></a></li>
+                <li class="mobile-active mob-insta"><a href="#"><img
+                      src="images/header//top-nav-icon-instagram.svg"></a></li>
+              </ul>
+            </li>
+          </ul>
+          <label for="menu-btn" class="btn menu-btn">
+            <i class='bx bx-menu'></i>
+          </label>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!----------------------header end-------------------------------->
+ 
+  <!----------------------TOUR DETAILS BANNER-------------------------------->
+   <style>
+    .banner-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 15px;
+      align-items: stretch;
+    }
+
+    .left-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .thumb-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .big-img {
+      width: 100%;
+      height: 100%;
+      max-height: 510px;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width:981px) {
+
+      .banner-grid {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+      }
+
+      .big-img {
+        height: 280px;
+      }
+
+      .thumb-img {
+        height: 130px;
+      }
+    }
+  </style>
+  
+  <div class="container">
+    <div class="banner-grid">
+
+      <div class="left-grid">
+        <div class="open-popup-btn" onclick="openFullPopup1()">
+          <img src="images/tourdetails/tour-details-banner-pic-2.jpg" class="thumb-img">
+        </div>
+
+        <div class="open-popup-btn" onclick="openFullPopup1()">
+          <img src="images/tourdetails/tour-details-banner-pic-3.jpg" class="thumb-img">
+        </div>
+
+        <div class="open-popup-btn" onclick="openFullPopup1()">
+          <img src="images/tourdetails/tour-details-banner-pic-4.jpg" class="thumb-img">
+        </div>
+
+        <div class="open-popup-btn" onclick="openFullPopup1()">
+          <img src="images/tourdetails/tour-details-banner-pic-5.jpg" class="thumb-img">
+        </div>
+      </div>
+
+      <div class="right-big open-popup-btn" onclick="openFullPopup1()">
+        <img src="images/tourdetails/tour-details-banner-pic-1.jpg" class="big-img">
+      </div>
+
+    </div>
+  </div>
+
+  <!----------------------MAIN CONTENT AREA-------------------------------->
+  <div class="tour-details-page_main-content">
+    <div class="container d-flex main-content-area">
+
+      <div class="left-part">
+        <h2>Masai Mara Safari | Best Of Africa 9D/8N</h2>
+        <!-------------->
+        <div class="trip-days-area">
+          <p class="trip-days-tag">9D/8N</p>
+          <div class="trip-days d-flex flex-wrap">
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">1</p>
+              <p class="tour-place">Day in<br><span>Nairobi</span>
+              </p>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">3</p>
+              <p class="tour-place">Days in<br><span>Masai Mara National Reserve</span>
+              </p>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">2</p>
+              <p class="tour-place">Days in<br><span>Navisha</span>
+              </p>
+            </div>
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">1</p>
+              <p class="tour-place">Day in<br><span>OI Pejeta Conservancy</span>
+              </p>
+            </div>
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">2</p>
+              <p class="tour-place">Days in<br><span>Nairobi</span>
+              </p>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center trip-days-item">
+              <p class="tour-days-number">2</p>
+              <p class="tour-place">Days in<br><span>Nairobi</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+        <!-------------->
+        <div class="tour-amenities">
+          <h5>Tour Amenities:</h5>
+          <ul>
+            <li><img src="./images/tourdetails/tour-drtails-amenities-icon-credit-card.svg">&nbsp;Accept Credit Card
+            </li>
+            <li><img src="./images/tourdetails//tour-drtails-amenities-icon-forex.svg">&nbsp;Forex Services</li>
+            <li><img src="./images/tourdetails//tour-drtails-amenities-icon-guide.svg">&nbsp;Guide</li>
+            <li><img src="./images/tourdetails//tour-drtails-amenities-icon-travel-insurance.svg">&nbsp;Travel Insurance
+            </li>
+            <li><img src="./images/tourdetails//tour-drtails-amenities-icon-visa.svg">&nbsp;Visa Assistance</li>
+            <li><img src="./images/tourdetails//tour-drtails-amenities-icon-safari.svg">&nbsp;Safari</li>
+          </ul>
+        </div>
+        <!-------------->
+        <div class="choose-trip">
+          <h5>Choose Trip Duration</h5>
+          <ul>
+            <li>
+              <img src="./images/tourdetails/thumb-1.jpg">
+              <p class="choose-trip-day">4 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-2.jpg">
+              <p class="choose-trip-day">5 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-3.jpg">
+              <p class="choose-trip-day">6 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-3.jpg">
+              <p class="choose-trip-day">7 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-5.jpg">
+              <p class="choose-trip-day">8 Days</p>
+            </li>
+
+            <!--  -->
+            <li>
+              <img src="./images/tourdetails/thumb-1.jpg">
+              <p class="choose-trip-day">4 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-2.jpg">
+              <p class="choose-trip-day">5 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-3.jpg">
+              <p class="choose-trip-day">6 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-3.jpg">
+              <p class="choose-trip-day">7 Days</p>
+            </li>
+            <li>
+              <img src="./images/tourdetails/thumb-5.jpg">
+              <p class="choose-trip-day">8 Days</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-------------->
+        <div class="stay-category">
+          <h5>Stay Category</h5>
+
+          <div class="stay-category-link-btn">
+            <a href="#" class="standard-btn active">Standard</a>
+          </div>
+
+          <div class="my-tabcontent">
+            <h6>Trip Overview</h6>
+            <p>Maasai Mara, also sometimes spelled Masai Mara and locally known simply as The Mara, is a large national
+              game reserve in Narok, Kenya, contiguous with the Serengeti National Park in Tanzania. It is named in
+              honour of the Maasai people, the ancestral inhabitants of the area, who migrated to the area from the Nile
+              Basin. Their description of the area when looked at from afar: "Mara" means "spotted" in the local Maasai
+              language, because of the short bushy trees which dot the landscape.</p>
+            <div class="include-exclude d-flex">
+              <div>
+                <h6>Includes</h6>
+                <ul class="include">
+                  <li>Travel Insurance</li>
+                  <li>All meal</li>
+                  <li>Safari</li>
+                </ul>
+              </div>
+              <div>
+                <h6>Excludes</h6>
+                <ul class="exclude">
+                  <li>Visa Fees</li>
+                  <li>Laundry</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tour-plan">
+              <h6>Tour Plan</h6>
+              <p>It is a long established fact that a reader will be distracted by the readable content of a page when
+                looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution
+                of letters, as opposed to using 'Content here, content here', making it look like readable English. Many
+                desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a
+                search for 'lorem ipsum' will uncover many web sites still in their infancy</p>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="right-part">
+
+        <div class="price-area">
+          <p class="main-price-strike">$ 3352</p>
+          <p class="main-price">$ 9852</p>
+          <div class="d-flex price-btn justify-content-between">
+            <a href="#" class="right-part-print-btn">Print Itinerary</a>
+            <a href="#" class="right-part-book-btn">Book Now</a>
+          </div>
+        </div>
+
+        <div class="form-area">
+          <h3>Masai Mara Safari | Best of Africa 9D/8N - $ 98,524</h3>
+
+          <form>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <div>
+              <div class="d-flex justify-content-between">
+                <select class="white_select select_category">
+                  <option value="">+91</option>
+                  <option value="location-1">+245</option>
+                  <option value="location-2">+65</option>
+                  <option value="location-3">+89</option>
+                </select>
+                <input type="tel" placeholder="Mobile">
+              </div>
+            </div>
+            <input type="datetime-local" placeholder="Travel date">
+            <input type="number" placeholder="Traveller Count">
+            <textarea placeholder="Message..."></textarea>
+            <button type="submit" class="send-enquiry-btn">Send Enquiry</button>
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!------------------tour-slide start--------------->
+  <div class="container tour-slide">
+    <h5>Similar Tour</h5>
+    <div class="swiper mySwiper2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="tour-box">
+            <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/home/featured-tour-7.jpg"
+                alt="Image 1" class="img-fluid gallery-page-image"></div>
+            <div class="tour-content-area">
+              <div class="price-duration">
+                <p class="only-duration">10 Days / 9 Nights</p>
+                <p class="only-price">$ 98,524</p>
+              </div>
+              <h4>Masai Mara Safari | Best of Africa</h4>
+              <div class="both-btn">
+                <a href="tour-details.html" class="view-details-btn">View Details</a>
+                <a href="productbook.html" class="book-now-btn">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="tour-box">
+            <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/home/featured-tour-8.jpg"
+                alt="Image 1" class="img-fluid gallery-page-image"></div>
+            <div class="tour-content-area">
+              <div class="price-duration">
+                <p class="only-duration">10 Days / 9 Nights</p>
+                <p class="only-price">$ 98,524</p>
+              </div>
+              <h4>Masai Mara Safari | Best of Africa</h4>
+              <div class="both-btn">
+                <a href="tour-details.html" class="view-details-btn">View Details</a>
+                <a href="productbook.html" class="book-now-btn">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="tour-box">
+            <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/home/featured-tour-9.jpg"
+                alt="Image 1" class="img-fluid gallery-page-image"></div>
+            <div class="tour-content-area">
+              <div class="price-duration">
+                <p class="only-duration">10 Days / 9 Nights</p>
+                <p class="only-price">$ 98,524</p>
+              </div>
+              <h4>Masai Mara Safari | Best of Africa</h4>
+              <div class="both-btn">
+                <a href="tour-details.html" class="view-details-btn">View Details</a>
+                <a href="productbook.html" class="book-now-btn">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="tour-box">
+            <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/home/featured-tour-7.jpg"
+                alt="Image 1" class="img-fluid gallery-page-image"></div>
+            <div class="tour-content-area">
+              <div class="price-duration">
+                <p class="only-duration">10 Days / 9 Nights</p>
+                <p class="only-price">$ 98,524</p>
+              </div>
+              <h4>Masai Mara Safari | Best of Africa</h4>
+              <div class="both-btn">
+                <a href="tour-details.html" class="view-details-btn">View Details</a>
+                <a href="productbook.html" class="book-now-btn">Book Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+
+  <!------------------tour-slide end--------------->
+
+
+  <!------------------footer start--------------->
+  <footer>
+    <div class="container footer-area d-flex justify-content-between flex-wrap">
+      <div>
+        <img src="images/logo/Logo-2.png">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod. It is a long established fact that a
+          reader will be distracted by the readable.</p>
+      </div>
+      <div>
+        <h5>Useful Information</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Need Help</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contact Us</h5>
+        <ul>
+          <li><a href="tel:9875374419"><img src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a></li>
+          <li><a href="#"><img src="images/header/top-nav-icon-location.svg">&nbsp;94/1C Garpar Road, Kolkata -
+              700009</a></li>
+          <li><a href="mailto:samrat@worldtrippersclub.com"><img
+                src="images/header/top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="follow-us">Follow Us</h5>
+        <a href="#"><img src="images/header/top-nav-icon-fb.svg"></a>
+        <a href="#"><img src="images/header/top-nav-icon-instagram.svg"></a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <p>© Copyright 2024. All rights reserved. Design and Developed by Truepid Technologies.</p>
+    </div>
+
+  </footer>
+  <!------------------footer end--------------->
+<!------------------full screen pop up 1--------------->
+    <!-- <button class="open-popup-btn" onclick="openFullPopup()">Open Full Screen Popup</button> -->
+    <div id="fullScreenPopuptour1" class="fullscreen-popup">
+      <div class="popup-inner">
+        <span class="close-popup" onclick="closeFullPopup1()">&times;</span>
+        <div class="swiper mySwiper3">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-1.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-2.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-3.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-4.jpg" />
+            </div>
+            <div class="swiper-slide" class="fullscreen-banner">
+              <img src="images/tourdetails/tour-details-banner-pic-5.jpg" />
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+
+     <script>
+      function openFullPopup1() {
+        const popup = document.getElementById("fullScreenPopuptour1");
+        popup.classList.add("active");
+      }
+      function closeFullPopup1() {
+        const popup = document.getElementById("fullScreenPopuptour1");
+        popup.classList.remove("active");
+      }
+    </script>
+    <!------------------full screen pop up 1--------------->
+
+
+
+
+
+  <!------------------full screen pop up 1--------------->
+  <!-- <button class="open-popup-btn" onclick="openFullPopup()">Open Full Screen Popup</button>
+  <div id="fullScreenPopuptour1" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup1()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-1.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-2.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/home/featured-tour-gallery-3.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- <script>
+    function openFullPopup1() {
+      const popup = document.getElementById("fullScreenPopuptour1");
+      popup.classList.add("active");
+    }
+    function closeFullPopup1() {
+      const popup = document.getElementById("fullScreenPopuptour1");
+      popup.classList.remove("active");
+    }
+  </script> -->
+  <!------------------full screen pop up 1--------------->
+
+  <!------------------full screen pop up 2--------------->
+  <div id="fullScreenPopuptour2" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup2()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-4.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-5.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/home/featured-tour-gallery-6.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openFullPopup2() {
+      const popup = document.getElementById("fullScreenPopuptour2");
+      popup.classList.add("active");
+    }
+    function closeFullPopup2() {
+      const popup = document.getElementById("fullScreenPopuptour2");
+      popup.classList.remove("active");
+    }
+  </script>
+  <!------------------full screen pop up 2--------------->
+
+  <!------------------full screen pop up 3--------------->
+  <div id="fullScreenPopuptour3" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup3()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-1.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/home/featured-tour-gallery-2.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/home/featured-tour-gallery-3.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openFullPopup3() {
+      const popup = document.getElementById("fullScreenPopuptour3");
+      popup.classList.add("active");
+    }
+    function closeFullPopup3() {
+      const popup = document.getElementById("fullScreenPopuptour3");
+      popup.classList.remove("active");
+    }
+  </script>
+  <!------------------full screen pop up 3--------------->
+
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/mine.js"></script>
+  <script src="js/uikit.js"></script>
+  <script src="js/uikit-icons.js"></script>
+
+
+
+  <script>
+    var swiper2 = new Swiper(".mySwiper2", {
+      spaceBetween: 30,
+      slidesPerView: 1,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      },
+
+      breakpoints: {
+        375: {
+          slidesPerView: 1,
+          spaceBetween: 20,
+        },
+        480: {
+          slidesPerView: 1,
+          spaceBetween: 20,
+        },
+        768: {
+          slidesPerView: 2,
+          spaceBetween: 40,
+        },
+        1024: {
+          slidesPerView: 4,
+          spaceBetween: 20,
+        },
+        1600: {
+          slidesPerView: 4,
+          spaceBetween: 20,
+        },
+      },
+    });
+  </script>
+
+  <script>
+    config = {
+      enableTime: true,
+      dateFormat: "Y-m-d H:i",
+    }
+    flatpickr("input[type=datetime-local]", {});
+    // flatpickr("#myID", {});
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Hotel Booking | Safari Wanderers</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/about-page-pic.png" />
+  <link rel="stylesheet" type="text/css" href="css/uikit.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+
+ <!----------------------header start-------------------------------->
+  <header>
+    <div class="top-bar">
+      <div class="container top-bar-area">
+        <div class="floated-left">
+          <ul>
+            <li><a href="tel:9875374419"><img src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a></li>
+            <li><img src="images/header/top-nav-icon-location.svg">&nbsp; 94/1C Garpar Road, Kolkata - 700009</li>
+            <li><a href="mailto:samrat@worldtrippersclub.com"><img
+                  src="images/header/top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a></li>
+          </ul>
+        </div>
+        <div class="floated-right">
+          <ul>
+            <li><a href="#"><img src="images/header/top-nav-icon-fb.svg"></a></li>
+            <li><a href="#"><img src="images/header/top-nav-icon-instagram.svg"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="container">
+        <div class="wrapper">
+          <div class="logo"><a href="index.html"><img src="images/logo/Logo.png"></a></div>
+          <input type="radio" name="slider" id="menu-btn">
+          <input type="radio" name="slider" id="close-btn">
+          <ul class="nav-links">
+            <label for="close-btn" class="btn close-btn">
+              <i class='bx bx-x'></i>
+            </label>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li>
+              <a href="#" class="desktop-item">Tour Packages<i class='bx bx-chevron-down'></i></a>
+              <input type="checkbox" id="showDrop">
+              <label for="showDrop" class="mobile-item">Tour Packages<i class='bx bx-chevron-down'></i></label>
+              <ul class="drop-menu">
+                <li><a href="tour-package.html">5 Days/ 6 Nights</a></li>
+                <li><a href="tour-package.html">7 Days/ 8 Nights</a></li>
+                <li><a href="tour-package.html">9 Days/ 10 Nights</a></li>
+                <li><a href="tour-package.html">8 Days/ 9 Nights</a></li>
+              </ul>
+            </li>
+            <li>
+
+              <a href="hotel-booking.html">Hotel Booking</a>
+            </li>
+            <li><a href="safari.html">Safari</a></li>
+            <li><a href="transportation.html">Transportation</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="login.html" data-toggle="modal" data-target="#loginModal">Travel Agent Login</a></li>
+            <li class="mobile-active"><a href="tel:9875374419"><img src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a>
+            </li>
+            <li class="mobile-active"><a href="#"><img src="images/header//top-nav-icon-location.svg">&nbsp;94/1C Garpar Road,
+                Kolkata - 700009</a></li>
+            <li class="mobile-active"><a href="mailto:samrat@worldtrippersclub.com"><img src="images/header//top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a>
+            </li>
+            <li class="mobile-active">
+              <ul>
+                <li class="mobile-active"><a href="#"><img src="images/header//top-nav-icon-fb.svg"></a></li>
+                <li class="mobile-active mob-insta"><a href="#"><img src="images/header//top-nav-icon-instagram.svg"></a></li>
+              </ul>
+            </li>
+          </ul>
+          <label for="menu-btn" class="btn menu-btn">
+            <i class='bx bx-menu'></i>
+          </label>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!----------------------header end-------------------------------->
+  <!----------------------BANNER-------------------------------->
+  <div class="hotel-booking-page-banner" style="background: url(./images/hotelbooking/hotel-booking-page-banner.jpg);">
+    <div class="banner-text">
+      <h1>Hotel Booking</h1>
+    </div>
+  </div>
+  <!------------------HOTEL FORM START--------------->
+  <div class="container">
+    <div class="hotel-banner-form">
+      <div class="form-area">
+        <div>
+          <label>Location</label><br>
+          <select class="hotel-drop_category my-dropdown">
+            <option value="">Kenya</option>
+            <option value="location-1">Navisha</option>
+            <option value="location-2">Nairobi</option>
+            <option value="location-3">Bungoma</option>
+          </select>
+
+          <p class="error-message">E</p>
+        </div>
+
+        <div>
+          <label>Check In</label><br>
+          <input class="form-control date-control" type="datetime-local" placeholder="Check in Date">
+          <p class="error-message">E</p>
+        </div>
+
+        <div>
+          <label>Check Out</label><br>
+          <input class="form-control date-control" type="datetime-local" placeholder="Check out Date">
+          <p class="error-message">E</p>
+        </div>
+
+        <div>
+          <label>Adults</label><br>
+          <select class="hotel-drop_category my-dropdown">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+          <p class="error-message">E</p>
+        </div>
+
+        <div>
+          <label>Child</label><br>
+          <select class="hotel-drop_category my-dropdown">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+          </select>
+
+          <p class="error-message">E</p>
+        </div>
+
+        <div><button type="submit" class="hotel-booking-page-search-btn">Search</button></div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!------------------HOTEL FORM END--------------->
+
+  <!------------------HOTEL NAME LIST--------------->
+  <div class="hotel-name-list">
+    <div class="container featured-tour-area">
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/hotelbooking/hotel-pic-1.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Hotel Sheraton International</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Nairobi and the</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup2()"><img src="images/hotelbooking/hotel-pic-2.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Taj Masaimara</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Navisha</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup3()"><img src="images/hotelbooking/hotel-pic-3.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Taj Ambosolii</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Kenya</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup1()"><img src="images/hotelbooking/hotel-pic-4.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Marriot Masaimara</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Nakuru</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup2()"><img src="images/hotelbooking/hotel-pic-5.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Hotel Sheraton</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Mombasa</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup3()"><img src="images/hotelbooking/hotel-pic-6.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Hotel Sheraton </h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Bungoma</h5>
+            <a href="#" class="reserve-btn">Request for Reservation</a>
+          </div>
+        </div>
+      </div>
+
+       <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup2()"><img src="images/hotelbooking/hotel-pic-5.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Hotel Sheraton</h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Mombasa</h5>
+          </div>
+          <a href="#" class="reserve-btn">Request for Reservation</a>
+        </div>
+      </div>
+
+      <div class="tour-box">
+        <div class="open-popup-btn" onclick="openFullPopup3()"><img src="images/hotelbooking/hotel-pic-6.jpg"
+            alt="Image 1" class="img-fluid gallery-page-image"></div>
+        <p class="only-price">INR 98,524 for 2 pax</p>
+        <div class="hotel-content-area">
+          <div class="price-duration">
+            <h4 class="hotel-name">Hotel Sheraton </h4>
+            <h5 class="hotel-place"><img src="images/hotel-booking-page-location-icon.svg"
+                style="width:12px; height:17px">&nbsp;Bungoma</h5>
+            <a href="#" class="reserve-btn">Request for Reservation</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!------------------footer start--------------->
+  <footer>
+    <div class="container footer-area d-flex justify-content-between flex-wrap">
+      <div>
+        <img src="images/logo/Logo-2.png">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod. It is a long established fact that a
+          reader will be distracted by the readable.</p>
+      </div>
+      <div>
+        <h5>Useful Information</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Need Help</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contact Us</h5>
+        <ul>
+          <li><a href="tel:9875374419"><img src="images/header/top-nav-icon-phone.svg">&nbsp;9875374419</a></li>
+          <li><a href="#"><img src="images/header/top-nav-icon-location.svg">&nbsp;94/1C Garpar Road, Kolkata -
+              700009</a></li>
+          <li><a href="mailto:samrat@worldtrippersclub.com"><img
+                src="images/header/top-nav-icon-mail.svg">&nbsp;samrat@worldtrippersclub.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="follow-us">Follow Us</h5>
+        <a href="#"><img src="images/header/top-nav-icon-fb.svg"></a>
+        <a href="#"><img src="images/header/top-nav-icon-instagram.svg"></a>
+      </div>
+    </div>
+
+    <div class="container copyright">
+      <p>© Copyright 2024. All rights reserved. Design and Developed by Truepid Technologies.</p>
+    </div>
+
+  </footer>
+  <!------------------footer end--------------->
+
+  <!----------------------Reservation Pop Up Start-------------------------------->
+  <!-- <button class="modal-btn">Open Modal</button>
+  <div class="modal-overlay">
+    <div class="modal-box">
+      <span class="modal-close">&times;</span>
+      <h2>Modal Title</h2>
+      <p>This is a class-based modal popup.</p>
+    </div>
+  </div> -->
+  <!----------------------Reservation Pop Up End-------------------------------->
+
+  <!------------------full screen pop up 1--------------->
+  <!-- <button class="open-popup-btn" onclick="openFullPopup()">Open Full Screen Popup</button> -->
+  <div id="fullScreenPopup1" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup1()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-1.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-2.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/hotelbooking/hotel-gallery-3.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+  <!------------------full screen pop up 1--------------->
+
+  <!------------------full screen pop up 2--------------->
+  <div id="fullScreenPopup2" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup2()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-4.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-5.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/hotelbooking/hotel-gallery-6.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+  <!------------------full screen pop up 2--------------->
+
+  <!------------------full screen pop up 3--------------->
+  <div id="fullScreenPopup3" class="fullscreen-popup">
+    <div class="popup-inner">
+      <span class="close-popup" onclick="closeFullPopup3()">&times;</span>
+      <div class="swiper mySwiper3">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-1.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"><img src="images/hotelbooking/hotel-gallery-2.jpg"></div>
+          <div class="swiper-slide" class="fullscreen-banner"> <img src="images/hotelbooking/hotel-gallery-3.jpg"></div>
+        </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+  <!------------------full screen pop up 3--------------->
+
+  <!------------------------------>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/mine.js"></script>
+  <script src="js/uikit.js"></script>
+  <script src="js/uikit-icons.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script> flatpickr("input[type=datetime-local]", {}); </script>
+
+  <script>
+    const modalBtn = document.querySelector(".modal-btn");
+    const modalOverlay = document.querySelector(".modal-overlay");
+    const modalClose = document.querySelector(".modal-close");
+    modalBtn.addEventListener("click", () => {
+      modalOverlay.style.display = "flex";
+    });
+    modalClose.addEventListener("click", () => {
+      modalOverlay.style.display = "none";
+    });
+    modalOverlay.addEventListener("click", (e) => {
+      if (e.target.classList.contains("modal-overlay")) {
+        modalOverlay.style.display = "none";
+      }
+    });
+  </script>
+
+  <script>
+    function openFullPopup1() {
+      const popup = document.getElementById("fullScreenPopup1");
+      popup.classList.add("active");
+    }
+    function closeFullPopup1() {
+      const popup = document.getElementById("fullScreenPopup1");
+      popup.classList.remove("active");
+    }
+  </script>
+  <script>
+    function openFullPopup2() {
+      const popup = document.getElementById("fullScreenPopup2");
+      popup.classList.add("active");
+    }
+    function closeFullPopup2() {
+      const popup = document.getElementById("fullScreenPopup2");
+      popup.classList.remove("active");
+    }
+  </script>
+  <script>
+    function openFullPopup3() {
+      const popup = document.getElementById("fullScreenPopup3");
+      popup.classList.add("active");
+    }
+    function closeFullPopup3() {
+      const popup = document.getElementById("fullScreenPopup3");
+      popup.classList.remove("active");
+    }
+  </script>
+
+</body>
+
+</html>

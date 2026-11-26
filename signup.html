@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Signup | Safari Wanderers</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon.png" />
+</head>
+
+<body>
+
+  <div class="background-grid"></div>
+  <div class="signup-box">
+    <h2>Welcome!</h2>
+    <p style="margin-bottom: 20px;">Signup with your details and get started</p>
+    <form class="signup-form">
+
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter Full Name" />
+          <p class="error">E</p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Phone No.</label>
+          <div class="phone-box">
+            <select>
+              <option value="">+91</option>
+              <option value="location-1">+245</option>
+              <option value="location-2">+65</option>
+              <option value="location-3">+89</option>
+            </select>
+            <input type="tel" placeholder="Enter Phone No." />
+          </div>
+          <p class="error">E</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter Email" />
+          <p class="error">E</p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Password</label>
+          <input type="tel" placeholder="Enter Password" />
+          <p class="error">E</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Business Name</label>
+          <input type="email" placeholder="Enter Business Name" />
+          <p class="error">E</p>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 singup-input-group">
+          <label>Location</label>
+          <input type="tel" placeholder="Enter Location" />
+          <p class="error">E</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-12 singup-input-group">
+          <label>GST No.</label>
+          <input type="email" placeholder="Enter GST No." />
+          <p class="error">E</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-12 singup-input-group">
+          <div class="upload-container">
+            <div class="upload-btn-wrapper">
+              <button class="upload-btn">Browse File</button>
+              <input type="file" name="myfile" id="fileInput" accept="image/*" />
+            </div>
+            <span id="fileName" class="file-name">No file chosen</span>
+          </div>
+          <p class="error">E</p>
+        </div>
+      </div>
+
+      <button type="submit" class="signup-btn">Sign Up</button>
+      <p class="exist-account">Already have an account? <a href="#">Login</a></p>
+
+    </form>
+  </div>
+
+  <!------------------------------>
+
+  <script>
+    document
+      .getElementById("fileInput")
+      .addEventListener("change", function () {
+        const fileName = this.files.length
+          ? this.files[0].name
+          : "No file chosen";
+        document.getElementById("fileName").textContent = fileName;
+      });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/mine.js"></script>
+</body>
+
+</html>
